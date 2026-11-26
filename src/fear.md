@@ -6,7 +6,9 @@ tags: article
 
 ## On AI fear
 
-> “Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them.” — Frank Herbert, Dune
+> Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them.
+>
+> <cite>Frank Herbert, Dune</cite>
 
 ---
 
