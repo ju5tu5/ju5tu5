@@ -243,9 +243,9 @@ header {
       }
       svg {
         height: 100%;
-        width: 100%;
         aspect-ratio: 1.64 / 1;
-        /* @media (prefers-reduced-motion: no-preference) {
+        /* No y-axis scrolling needed
+        @media (prefers-reduced-motion: no-preference) {
           @supports (animation-timeline: scroll()) {
             animation: rotateY linear;
             animation-timeline: scroll(root x);
