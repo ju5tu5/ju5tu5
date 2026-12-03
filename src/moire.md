@@ -120,10 +120,17 @@ I find these visual artifacts fascinating and did a few experiments using multip
     label {
       display: flex;
       flex-flow: row-reverse;
+      justify-content: flex-end;
+      align-items: flex-end;
       position: absolute;
       color: var(--medium);
-
+      top: 0;
       bottom: 0;
+      left: 0;
+      right: 0;
+      input {
+        margin: .4rem;
+      }
     }
   }
 
