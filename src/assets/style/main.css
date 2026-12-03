@@ -1,6 +1,6 @@
 /* MARK: Typography
 */
-@font-face {
+/* @font-face {
   font-family: 'EBGaramond';
   src: url(../type/EBGaramond/EBGaramond-VariableFont_wght.ttf)
     format('truetype');
@@ -19,7 +19,7 @@
 @font-face {
   font-family: 'CalSans';
   src: url(../type/CalSans/CalSansVF.ttf) format('truetype');
-}
+} */
 
 /* MARK: visually-hidden
 Following https://www.a11yproject.com/posts/how-to-hide-content/ */
