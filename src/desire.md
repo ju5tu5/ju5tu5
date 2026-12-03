@@ -31,11 +31,12 @@ want to be a person who'd want to write more, or a fifth..., sixth... etcetera a
 
 Infinite regressions are fun but crash computers as well as brains.. But the problem paerists,
 how do i set myself to writing? Luckily, for me, there is a surprisingly easy and fullfilling
-answer to this problem: Love!^[Belgian philospher Cuypers discovered this answer in Frankfurts own _In The Importance of What We Care About (1982)_] We can't always decide
-what we desire, sometimes it just happens; we feel love for something or someone. This love precedes
-rationality and gives us reasons to do things. Therein lies a sollution, you don't have to analyse
-your desires ad infinitum, there simply is stuff you love. The only thing that keeps me from doing
-things is actually reserving time for it, to accomplish that i need to decide if i love this particular
+answer to this problem: Love!^[Belgian philospher Cuypers discovered this answer in Frankfurts own
+_In The Importance of What We Care About (1982)_] We can't always decide what we desire, sometimes
+it just happens; we feel love for something or someone. This love precedes rationality and gives us
+reasons to do things. Therein lies a sollution, you don't have to analyse your desires ad infinitum,
+there simply is stuff you love. The only thing that keeps me from doing things is actually reserving
+time for it, to accomplish that i need to decide if i love this particular
 thing enough to set myself to do it.
 
 <style>
