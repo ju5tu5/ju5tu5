@@ -157,6 +157,8 @@ p + p {
   margin-top: var(--gap);
 }
 
+/* MARK: Quotes and citations
+*/
 blockquote p:first-of-type::before {
   position: relative;
   content: '“';
@@ -169,6 +171,24 @@ blockquote p:has(cite) {
 
   &::before {
     content: '— ';
+  }
+}
+
+a.citation-ref {
+  color: inherit;
+  text-decoration: none;
+}
+
+section.citations {
+  ul {
+    list-style-type: none;
+    li + li {
+      margin-top: var(--gap);
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
   }
 }
 
