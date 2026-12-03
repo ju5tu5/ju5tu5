@@ -1,26 +1,3 @@
-/* MARK: Typography
-*/
-/* @font-face {
-  font-family: 'EBGaramond';
-  src: url(../type/EBGaramond/EBGaramond-VariableFont_wght.ttf)
-    format('truetype');
-  font-optical-sizing: auto;
-  font-style: normal;
-  font-weight: 400 800;
-}
-@font-face {
-  font-family: 'EBGaramond';
-  src: url(../type/EBGaramond/EBGaramond-Italic-VariableFont_wght.ttf)
-    format('truetype');
-  font-optical-sizing: auto;
-  font-style: italic;
-  font-weight: 400 800;
-}
-@font-face {
-  font-family: 'CalSans';
-  src: url(../type/CalSans/CalSansVF.ttf) format('truetype');
-} */
-
 /* MARK: visually-hidden
 Following https://www.a11yproject.com/posts/how-to-hide-content/ */
 .visually-hidden {
@@ -72,7 +49,6 @@ select {
   font: inherit;
 }
 
-p,
 h1,
 h2,
 h3,
@@ -80,19 +56,12 @@ h4,
 h5,
 h6 {
   overflow-wrap: break-word;
+  text-wrap: balance;
 }
 
 p {
   text-wrap: pretty;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  text-wrap: balance;
+  overflow-wrap: break-word;
 }
 
 #root,
@@ -110,8 +79,10 @@ html {
   --light: hsl(0, 0%, 85%);
   --medium: hsl(0, 0%, 55%);
   --dark: hsl(0, 0%, 40%);
+
   --color-foreground: CanvasText;
   --color-background: Canvas;
+  --color-highlight: red;
 
   --gap: 1rem;
 
@@ -133,8 +104,7 @@ body {
     'ss06' on,
     'zero' on;
   font-weight: 400;
-  font-size: large;
-  line-height: 1.4em; */
+  font-size: large; */
 
   background-color: var(--color-background);
   color: var(--color-foreground);
