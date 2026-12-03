@@ -1,12 +1,27 @@
-:root {
-  --light: hsl(0, 0%, 85%);
-  --medium: hsl(0, 0%, 55%);
-  --dark: hsl(0, 0%, 40%);
-
-  --gap: 1rem;
+/* MARK: Typography
+*/
+@font-face {
+  font-family: 'EBGaramond';
+  src: url(../type/EBGaramond/EBGaramond-VariableFont_wght.ttf)
+    format('truetype');
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 400 800;
+}
+@font-face {
+  font-family: 'EBGaramond';
+  src: url(../type/EBGaramond/EBGaramond-Italic-VariableFont_wght.ttf)
+    format('truetype');
+  font-optical-sizing: auto;
+  font-style: italic;
+  font-weight: 400 800;
+}
+@font-face {
+  font-family: 'CalSans';
+  src: url(../type/CalSans/CalSansVF.ttf) format('truetype');
 }
 
-/* MARK: Hide content
+/* MARK: visually-hidden
 Following https://www.a11yproject.com/posts/how-to-hide-content/ */
 .visually-hidden {
   clip: rect(0 0 0 0);
@@ -87,15 +102,19 @@ h6 {
 
 /* MARK: Basic elements
 */
-* {
-  box-sizing: border-box;
-}
-
 [id] {
   scroll-margin: 5rem;
 }
 
 html {
+  --light: hsl(0, 0%, 85%);
+  --medium: hsl(0, 0%, 55%);
+  --dark: hsl(0, 0%, 40%);
+  --color-foreground: CanvasText;
+  --color-background: Canvas;
+
+  --gap: 1rem;
+
   scroll-behavior: smooth;
 }
 
@@ -106,13 +125,42 @@ body {
     'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
   font-weight: normal;
 
-  background-color: Canvas;
-  color: CanvasText;
+  /* font-family: 'EBGaramond', serif;
+  font-feature-settings:
+    'onum' on,
+    'pnum' on,
+    'dlig' on,
+    'ss06' on,
+    'zero' on;
+  font-weight: 400;
+  font-size: large;
+  line-height: 1.4em; */
+
+  background-color: var(--color-background);
+  color: var(--color-foreground);
   color-scheme: light dark;
 }
 
 .noscroll {
   overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  /* font-family: 'CalSans', sans-serif;
+  font-variation-settings:
+    'opsz' 11,
+    'GEOM' 0,
+    'wght' 666,
+    'YTAS' 1600,
+    'SHRP' 0,
+    'ital' 0;
+  font-feature-settings: 'ss02' on;
+  line-height: 1.15em; */
 }
 
 h2 {
@@ -133,6 +181,7 @@ sup {
 
 sup a,
 .footnotes a {
+  color: inherit;
   text-decoration: none;
 }
 
