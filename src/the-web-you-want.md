@@ -106,7 +106,7 @@ Congratulations! You made it to the end of this essay. Let's recap the things we
 3. The pronoun 'you', whether addressing a singular self, an unknowable Other, or an entire audience, ultimately resists reduction to any single referent, mirroring the pluriverse itself: a web that can never be one thing for everyone, yet must somehow be everything for anyone.
 4. Beneath all the philosophical wizardry of lack, bad faith, and mimetic rivalry, the path to the web you want turns out to be disarmingly simple: love the web enough to care for it and decide how you give it your time.
 
-The thing you will focus on in work or in private can be any of the following options: [the/a] web [you/they/i] [want/love], filling them all out you can decide to strive for: the web you want, the web they want, the web i want, the web you love, the web they love, the web i love, a web you want, a web they want, a web i want, a web you love, a web they love and finally a web i love, which to me is the most apealing option.
+The thing you spend precious time on can be any of the following options: [the/a] web [you/they/i] [want/love], filling them all out you can decide to strive for: the web you want, the web they want, the web i want, the web you love, the web they love, the web i love, a web you want, a web they want, a web i want, a web you love, a web they love and finally a web i love, which to me is the most apealing option.
 
 [#Foucault, 1977]: Foucault, M. (1977). Discipline and punish: The birth of the prison (A. Sheridan, trans.). Penguin Classics.
 
