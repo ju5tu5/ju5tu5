@@ -1,5 +1,5 @@
-/* MARK: visually-hidden
-Following https://www.a11yproject.com/posts/how-to-hide-content/ */
+/* MARK: Utility classes
+Using insights from https://www.a11yproject.com/posts/how-to-hide-content/ */
 .visually-hidden {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
@@ -10,8 +10,17 @@ Following https://www.a11yproject.com/posts/how-to-hide-content/ */
   width: 1px;
 }
 
-/* MARK: Reset by Josh Comeau
-Following https://www.joshwcomeau.com/css/custom-css-reset/ */
+.noscroll {
+  overflow: hidden;
+}
+
+/* MARK: Basic elements
+Using insights from https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+[id] {
+  scroll-margin: 5rem;
+}
+
 *,
 *::before,
 *::after {
@@ -22,6 +31,20 @@ Following https://www.joshwcomeau.com/css/custom-css-reset/ */
   margin: 0;
 }
 
+html {
+  --light: hsl(0, 0%, 85%);
+  --medium: hsl(0, 0%, 55%);
+  --dark: hsl(0, 0%, 40%);
+
+  --color-foreground: CanvasText;
+  --color-background: Canvas;
+  --color-highlight: red;
+
+  --gap: 1rem;
+
+  scroll-behavior: smooth;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     interpolate-size: allow-keywords;
@@ -29,24 +52,18 @@ Following https://www.joshwcomeau.com/css/custom-css-reset/ */
 }
 
 body {
+  position: relative;
+  /* https://modernfontstacks.com/ */
+  font-family:
+    'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
+  font-weight: normal;
+
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  color-scheme: light dark;
+
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
-}
-
-img,
-picture,
-video,
-canvas,
-svg {
-  display: block;
-  max-width: 100%;
-}
-
-input,
-button,
-textarea,
-select {
-  font: inherit;
 }
 
 h1,
@@ -64,50 +81,13 @@ p {
   overflow-wrap: break-word;
 }
 
-#root,
-#__next {
-  isolation: isolate;
-}
-
-/* MARK: Basic elements
-*/
-[id] {
-  scroll-margin: 5rem;
-}
-
-html {
-  --light: hsl(0, 0%, 85%);
-  --medium: hsl(0, 0%, 55%);
-  --dark: hsl(0, 0%, 40%);
-
-  --color-foreground: CanvasText;
-  --color-background: Canvas;
-  --color-highlight: red;
-
-  --gap: 1rem;
-
-  scroll-behavior: smooth;
-}
-
-body {
-  position: relative;
-  /* https://modernfontstacks.com/ */
-  font-family:
-    'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
-  font-weight: normal;
-
-  background-color: var(--color-background);
-  color: var(--color-foreground);
-  color-scheme: light dark;
-}
-
-.noscroll {
-  overflow: hidden;
-}
-
-main ol,
-main ul {
-  padding-inline-start: var(--gap);
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
 }
 
 sup {
@@ -129,79 +109,11 @@ hr {
   background: CanvasText;
 }
 
-main {
-  * + * {
-    margin-block-start: var(--gap);
-  }
-}
-
-/* MARK: Quotes and citations
-*/
-blockquote p {
-  &:first-of-type::before {
-    /* position: relative; */
-    content: '“';
-  }
-  &:nth-last-of-type(2)::after {
-    content: '”';
-  }
-  &:has(cite) {
-    margin-block-start: 0.3em;
-
-    &::before {
-      content: '— ';
-    }
-  }
-}
-
-a.citation-ref {
-  color: inherit;
-  text-decoration: none;
-}
-
-section.citations {
-  ul {
-    padding: 0;
-    list-style-type: none;
-    li + li {
-      margin-top: var(--gap);
-    }
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-  }
-}
-
-/* MARK: Main
-*/
-main {
-  --colls: 1;
-
-  position: relative;
-  padding: 5rem var(--gap) 3rem var(--gap);
-
-  max-width: 100%;
-  min-height: 100vh;
-
-  display: grid;
-  grid-template-columns: repeat(var(--colls), 1fr);
-  gap: var(--gap);
-}
-
-@media (min-width: 30rem) {
-  main {
-    --colls: 12;
-    place-items: center;
-    justify-content: stretch;
-  }
-}
-
-section.footnotes {
-  font-size: 0.8em;
-  p {
-    display: inline;
-  }
+input,
+button,
+textarea,
+select {
+  font: inherit;
 }
 
 /* MARK: Header
@@ -384,12 +296,88 @@ nav.open {
   }
 }
 
-@keyframes rotateY {
+/* @keyframes rotateY {
   0% {
     transform: rotateY(0deg);
   }
   100% {
     transform: rotateY(720deg);
+  }
+} */
+
+/* MARK: Main
+*/
+main {
+  --colls: 1;
+
+  position: relative;
+  padding: 5rem var(--gap) 3rem var(--gap);
+
+  max-width: 100%;
+  min-height: 100vh;
+
+  display: grid;
+  grid-template-columns: repeat(var(--colls), 1fr);
+  gap: var(--gap);
+
+  * + * {
+    margin-block-start: var(--gap);
+  }
+
+  ol,
+  ul {
+    padding-inline-start: var(--gap);
+  }
+}
+
+@media (min-width: 30rem) {
+  main {
+    --colls: 12;
+    place-items: center;
+    justify-content: stretch;
+  }
+}
+
+blockquote p {
+  &:first-of-type::before {
+    /* position: relative; */
+    content: '“';
+  }
+  &:nth-last-of-type(2)::after {
+    content: '”';
+  }
+  &:has(cite) {
+    margin-block-start: 0.3em;
+
+    &::before {
+      content: '— ';
+    }
+  }
+}
+
+section.footnotes {
+  font-size: 0.8em;
+  p {
+    display: inline;
+  }
+}
+
+a.citation-ref {
+  color: inherit;
+  text-decoration: none;
+}
+
+section.citations {
+  ul {
+    padding: 0;
+    list-style-type: none;
+    li + li {
+      margin-top: var(--gap);
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
   }
 }
 
