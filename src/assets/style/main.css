@@ -96,16 +96,6 @@ body {
     'Iowan Old Style', 'Palatino Linotype', 'URW Palladio L', P052, serif;
   font-weight: normal;
 
-  /* font-family: 'EBGaramond', serif;
-  font-feature-settings:
-    'onum' on,
-    'pnum' on,
-    'dlig' on,
-    'ss06' on,
-    'zero' on;
-  font-weight: 400;
-  font-size: large; */
-
   background-color: var(--color-background);
   color: var(--color-foreground);
   color-scheme: light dark;
@@ -115,33 +105,9 @@ body {
   overflow: hidden;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  /* font-family: 'CalSans', sans-serif;
-  font-variation-settings:
-    'opsz' 11,
-    'GEOM' 0,
-    'wght' 666,
-    'YTAS' 1600,
-    'SHRP' 0,
-    'ital' 0;
-  font-feature-settings: 'ss02' on;
-  line-height: 1.15em; */
-}
-
-h2 {
-  margin-top: 0.2rem;
-  margin-bottom: var(--gap);
-}
-
-ol,
-ul {
-  padding: 0;
-  list-style-position: inside;
+main ol,
+main ul {
+  padding-inline-start: var(--gap);
 }
 
 sup {
@@ -156,40 +122,35 @@ sup a,
 }
 
 hr {
-  margin: 1rem 0;
+  margin-block: var(--gap);
   border: 0;
-  height: 1px;
   width: 7rem;
+  height: 1px;
   background: CanvasText;
 }
 
-p + h1,
-p + h2,
-p + h3,
-p + h4,
-p + h5,
-p + h6 {
-  margin-top: var(--gap);
-}
-
-p + p {
-  margin-top: var(--gap);
+main {
+  * + * {
+    margin-block-start: var(--gap);
+  }
 }
 
 /* MARK: Quotes and citations
 */
-blockquote p:first-of-type::before {
-  position: relative;
-  content: '“';
-}
-blockquote p:nth-last-of-type(2)::after {
-  content: '”';
-}
-blockquote p:has(cite) {
-  margin-top: 0.3em;
+blockquote p {
+  &:first-of-type::before {
+    /* position: relative; */
+    content: '“';
+  }
+  &:nth-last-of-type(2)::after {
+    content: '”';
+  }
+  &:has(cite) {
+    margin-block-start: 0.3em;
 
-  &::before {
-    content: '— ';
+    &::before {
+      content: '— ';
+    }
   }
 }
 
@@ -200,6 +161,7 @@ a.citation-ref {
 
 section.citations {
   ul {
+    padding: 0;
     list-style-type: none;
     li + li {
       margin-top: var(--gap);
