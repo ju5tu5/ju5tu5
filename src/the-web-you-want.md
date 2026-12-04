@@ -6,8 +6,6 @@ tags: article
 
 ## Four Words: The Web You Want
 
-NB: Vasilis asked me to recklessly put this text online, i'm still adding references..
-
 The instigator for this talk is Vasilis van Gemert who had the brilliant idea to organise a conference called 'The Web You Want' at the Amsterdam University of Applied Sciences. Me being me - computer scientist/ philosopher/ lecturer - i immediately started tripping on the title: Why these exact choice of words? What does it all mean? This is due to an acquired philosophical tendency to complexify everything i encounter beyond comprehension, looking for clarity i might never reach. However, the journey is more important than the destination… right? I'd like you to tag along on this trip along four words in which i will ask the following questions and, within given time, search for possible answers.
 
 ### Four questions
@@ -33,9 +31,9 @@ We can interpret this as a reflection of epistemology, the study of knowledge: '
 
 Excavating the meaning of a word is a very Foucaultian thing to do but before getting out “power”-tools and drilling down we need a small background story about philosophy of language.
 
-There is this Austrian high-class guy called Wittgenstein who wrote the _Tractatus Logico-Philosphicus_, arguing how language only makes sense if there is a testable connection to observable things. This so called 'correspondence theory of language' roots out religion and metaphysics as philosophizable concepts because by nature there can't ever be concrete answers. A lot of philosophers in the Anglo-Saxon world embraced this idea naming their philosophy 'analytic' as opposed to more European focused 'continental' philosophy. However, nudged by Gödels incompleteness theorem, Wittgenstein slowly realised that he himself was actually pretty continental, so he changed his mind and wrote _Philosophische Untersuchungen_, in which he states that he used to be utterly wrong. Language gets its meaning in use and words have value in the way they are used. In fact everything we do is explainable as an engagement in language games, like the one we are in right now. Let that sink in…
+There is this Austrian high-class guy called Wittgenstein who wrote the _Tractatus Logico-Philosphicus_ [#Wittgenstein, 1921], arguing how language only makes sense if there is a testable connection to observable things. This so called 'correspondence theory of language' roots out religion and metaphysics as philosophizable concepts because by nature there can't ever be concrete answers. A lot of philosophers in the Anglo-Saxon world embraced this idea naming their philosophy 'analytic' as opposed to more European focused 'continental' philosophy. However, nudged by Gödels incompleteness theorem, Wittgenstein slowly realised that he himself was actually pretty continental, so he changed his mind and wrote _Philosophische Untersuchungen_ [#Wittgenstein, 1953], in which he states that he used to be utterly wrong. Language gets its meaning in use and words have value in the way they are used. In fact everything we do is explainable as an engagement in language games, like the one we are in right now. Let that sink in…
 
-Back to Foucault.. With similarities to Wittgenstein he researches truth-games and shows how power, knowledge, and discourse mutually shape one another, thereby determining what is considered as true, normal, and possible in a given society. For him a “word” is never just a neutral label but a node where history, power, and knowledge converge. “Words” nudge their users towards certain kinds of behaviour through a process called normalization. In other words, and channeling McLuhan, we shape our ~~tools~~ languages and in turn, our ~~tools~~ languages shape us.
+Back to Foucault.. With similarities to Wittgenstein he researches truth-games and shows how power, knowledge, and discourse mutually shape one another, thereby determining what is considered as true, normal, and possible in a given society [#Foucault, 1980]. For him a “word” is never just a neutral label but a node where history, power, and knowledge converge. “Words” nudge their users towards certain kinds of behaviour through a process called normalization [#Foucault, 1977]. In other words, and channeling McLuhan, we shape our ~~tools~~ languages and in turn, our ~~tools~~ languages shape us [#McLuhan, 1964].
 
 Let's follow in Foucault's wake and explore the everyday use of the word “web” to see if we can excavate hidden power structures. Occupational bias forces me towards the WWW but of course there are a lot of everyday physical conceptions of the word 'web', like a spider web, other woven material and figurative uses like web of lies. Let's see what secrets lie in the heart of these everyday uses stating deliberately that what follows is in no way individually necessary and jointly sufficient to capture all possible uses of the word 'web'.
 
@@ -79,7 +77,7 @@ Let's leave this thought here and look at the part first question. It is about a
 
 'You' might signify 'me' and this aligns perfectly with Vasilis' exclusive design approach. '_The_ web', _my_ web, real connections with real people devoting very real time to real content. Everything i open actually interesting to read, for me! Enter the ultimate 'Justus' bubble, no more generated slop, no commercial traps mining my attention, just quality ASCII-arted content perfectly aligned with my personal interest grid and never… any… banner… Maybe there's something in it for you, maybe not, i don't care, my web. This sounds wonderfully scary and very solopsistic but we are actually algorithmically forced into bubbles on a daily basis and judging by numbers we seem to enjoy it. I don't know about you, but i would very much like to meet Others and have my assumptions destroyed, preferably replaced with new insights based on better arguments. Please be gentle, not all my assumptions at once…
 
-'You', might also mean you, any other person in the audience, imagine the web YOU want. The question arises if there will be anything appealing to 'my' specific taste inside 'your' bubble. But this would also form a philosophical problem called the 'problem of other minds'. If the web is made especially for you, and others are a part of creating it, then there must be something it is like to be you? Nagel might want a few words with you if you actually think there is.. and even if there is, can 'Others' actually experience what it is like? This 'Otherness', what Levinas calls 'alterity', lies in the fact that Other people are infinitely beyond comprehension. We simply can't grasp the infinitely transcending Otherness they represent. That is what makes the web fun, being amazed by all these wonderful people with weird fascinations.
+'You', might also mean you, any other person in the audience, imagine the web YOU want. The question arises if there will be anything appealing to 'my' specific taste inside 'your' bubble. But this would also form a philosophical problem called the 'problem of other minds'. If the web is made especially for you, and others are a part of creating it, then there must be something it is like to be you? Nagel might want a few words with you if you actually think there is.. and even if there is, can 'Others' actually experience what it is like? This 'Otherness', what Levinas calls 'alterity' [#Levinas, 1961], lies in the fact that Other people are infinitely beyond comprehension. We simply can't grasp the infinitely transcending Otherness they represent. That is what makes the web fun, being amazed by all these wonderful people with weird fascinations.
 
 'You' can also address a group of people and might even address a part or even all of you, this audience as a whole. This conference is called 'the web you want' and here you are. The thing being talked about here is probably something you actually want or you wouldn't be here! The 'you' in the title combined with the 'want', might have spoken to your _fear of missing out_ (FOMO). Could this be a perfect marketing strategy conjured to fill these seats? Picture Vasilis caressing his copy of Cialdini, gloating over all you people that actually turned up. Maybe he even meant to use 'you' in a directive way, demanding that what is presented here today should be the actual web we want… Well, let me tell you, I've worked with Vasilis for some time now, long enough to conclude that this could never be his intention.
 
@@ -89,15 +87,15 @@ The last option is that 'you' is used to address us as a group of people, but in
 
 As you can probably imagine, there is a lot of philosophy on the subject of desire as it entails an important human faculty. I'll rush by a few french philosophers trying not to make things too abstract.
 
-For Lacan, a psychoanalytic, desire comes from a fundamental "lack" or incompleteness. Desire is a not drive towards satisfaction but a perpetual movement around absence, rooted in the fact that as soon as we learn language we lose unmediated access to ourselves and to the world. Desire tries to fill that gap by fixating on a goal, the thing that promises satisfaction is called _l'objet petit a_ which is not a real thing but a fantasy placeholder that keeps desire in motion. This is not a desire you have but a desire that has you, and satisfaction will always displaced or somehow off. That is why desire immediately relocates to the next thing. The Lacanian approach is not to satisfy your desires but to transcend them. Traversing the fantasy and recognize our _l'objet petit a_ as structural placeholder and start relating to our lack instead of being tyrannized by it. Through this process our relation towards incompleteness changes towards _désir assumé_, assumed or accepted desire knowing that it will never be fulfilled but will be a life-work.
+For Lacan, a psychoanalytic, desire comes from a fundamental "lack" or incompleteness [#Lacan, 1966]. Desire is a not drive towards satisfaction but a perpetual movement around absence, rooted in the fact that as soon as we learn language we lose unmediated access to ourselves and to the world. Desire tries to fill that gap by fixating on a goal, the thing that promises satisfaction is called _l'objet petit a_ which is not a real thing but a fantasy placeholder that keeps desire in motion. This is not a desire you have but a desire that has you, and satisfaction will always displaced or somehow off. That is why desire immediately relocates to the next thing. The Lacanian approach is not to satisfy your desires but to transcend them. Traversing the fantasy and recognize our _l'objet petit a_ as structural placeholder and start relating to our lack instead of being tyrannized by it. Through this process our relation towards incompleteness changes towards _désir assumé_, assumed or accepted desire knowing that it will never be fulfilled but will be a life-work.
 
-Sartre holds the view that desire is a key part of human freedom and subjectivity, the spark that sets us into motion, that makes us project ourselves into the future. However, Sartre warns of 'bad faith', where we pursue desires imposed by external sources rather than those that reflect our authentic self. With Sartre we can ask if 'the web you want' entails a desire that is truly your own or a wish/ dream or that it is shaped by societal expectations?
+Sartre holds the view that desire is a key part of human freedom and subjectivity, the spark that sets us into motion, that makes us project ourselves into the future. However, Sartre warns of 'bad faith' [#Sartre, 1943], where we pursue desires imposed by external sources rather than those that reflect our authentic self. With Sartre we can ask if 'the web you want' entails a desire that is truly your own or a wish/ dream or that it is shaped by societal expectations?
 
-According to Girard there is no such thing as authentic desire because our desires are always shaped by the desires of others. We want what others want because we imitate their desires in a struggle for recognition. Desire is not a direct relation between subject -> object, but a triangular one, subject -> model -> object. Copied desires often lead to rivalry, conflict, and a "desire to desire" and managing them requires, in line with Lacan, awareness and an intentional shift of focus, not suppression. We can never fully eliminate our mimetic nature, but we can manage its destructive tendencies by moving from unconscious imitation to conscious awareness. We can do this by identifying the models underneath our desires and ask 'who' makes me want this instead of 'what' do i want. Then you decide if the model is an internal rival telling you that you are not good enough, or a distant idol that you consciously hold in awe. You can use these insights to stop fussing over rivalry and start actively following worthy role-models.
+According to Girard there is no such thing as authentic desire because our desires are always shaped by the desires of others. We want what others want because we imitate their desires in a struggle for recognition. Desire is not a direct relation between subject -> object, but a triangular one, subject -> model -> object [#Girard, 1961]. Copied desires often lead to rivalry, conflict, and a "desire to desire" and managing them requires, in line with Lacan, awareness and an intentional shift of focus, not suppression. We can never fully eliminate our mimetic nature, but we can manage its destructive tendencies by moving from unconscious imitation to conscious awareness. We can do this by identifying the models underneath our desires and ask 'who' makes me want this instead of 'what' do i want. Then you decide if the model is an internal rival telling you that you are not good enough, or a distant idol that you consciously hold in awe. You can use these insights to stop fussing over rivalry and start actively following worthy role-models.
 
-Now that we have a little background in desire we can look at the temporality of 'the web you want' or in other words, is there a 'when' connected to the fulfilment of this desire. Frankfurt likes to nitpick about these things and distinguishes multiple orders of desire. The 'want'ing of the web sounds like it might be a second or third order desire. In first order desires you 'want' something concrete that is easily satisfied: Either you decide to act on your craving and get that sweet-tooth it's share, or you don't and work on flattening curves instead. The overwhelming size of the web hints at the impossibility of being a first order desire. Second order desires are more abstract, one step removed from our actual experience and describe things like: i wish i wouldn't crave for sweets or i wish the web would be another place. Second order desires are usually conflicting and therefore much more difficult to deal with. Third order desires are way out there and feel a bit like placing accountability outside yourself, desires like: i want to be a person who'd want do things. There is discussion on the possibility of third order desire as it is the first step in an infinite regression. We could for instance think up a fourth-order desire in which i would want to be a person would want to be a person who'd want something, or a fifth..., sixth... et cetera ad infinitum.
+Now that we have a little background in desire we can look at the temporality of 'the web you want' or in other words, is there a 'when' connected to the fulfilment of this desire. Frankfurt likes to nitpick about these things and distinguishes multiple orders of desire [#Frankfurt, 1971]. The 'want'ing of the web sounds like it might be a second or third order desire. In first order desires you 'want' something concrete that is easily satisfied: Either you decide to act on your craving and get that sweet-tooth it's share, or you don't and work on flattening curves instead. The overwhelming size of the web hints at the impossibility of being a first order desire. Second order desires are more abstract, one step removed from our actual experience and describe things like: i wish i wouldn't crave for sweets or i wish the web would be another place. Second order desires are usually conflicting and therefore much more difficult to deal with. Third order desires are way out there and feel a bit like placing accountability outside yourself, desires like: i want to be a person who'd want do things. There is discussion on the possibility of third order desire as it is the first step in an infinite regression. We could for instance think up a fourth-order desire in which i would want to be a person would want to be a person who'd want something, or a fifth..., sixth... et cetera ad infinitum.
 
-Infinite regressions are fun but crash computers as well as brains.. But our problem persists, how do we explain want in our search for clarity? Luckily, the Belgian philosopher Stefaan Cuypers (KU Leuven) conjured a surprisingly easy and fulfilling answer to the problem described by Frankfurt: Love! We are influenced by others and can't always decide what desire or choose to follow, sometimes it just happens; we feel love for something or someone. This love precedes rationality and gives us reasons to do things we care for. Following Cuypers, the only thing that keeps you from realising the web you want is to really embrace the goal and actually reserve time to deliver things you are passionate about. This might sounds easy but is one of the hardest things to do in the maelstrom of things bombarded at us in the experience of life.
+Infinite regressions are fun but crash computers as well as brains.. But our problem persists, how do we explain want in our search for clarity? Luckily, the Belgian philosopher Stefaan Cuypers (KU Leuven) conjured a surprisingly easy and fulfilling answer to the problem described by Frankfurt: Love! [#Frankfurt, 1982] We are influenced by others and can't always decide what desire or choose to follow, sometimes it just happens; we feel love for something or someone. This love precedes rationality and gives us reasons to do things we care for. Following Cuypers, the only thing that keeps you from realising the web you want is to really embrace the goal and actually reserve time to deliver things you are passionate about. This might sounds easy but is one of the hardest things to do in the maelstrom of things bombarded at us in the experience of life.
 
 ## To conclude
 
@@ -108,45 +106,29 @@ Congratulations! You made it to the end of this essay. Let's recap the things we
 3. The pronoun 'you', whether addressing a singular self, an unknowable Other, or an entire audience, ultimately resists reduction to any single referent, mirroring the pluriverse itself: a web that can never be one thing for everyone, yet must somehow be everything for anyone.
 4. Beneath all the philosophical wizardry of lack, bad faith, and mimetic rivalry, the path to the web you want turns out to be disarmingly simple: love the web enough to care for it and decide how you give it your time.
 
-## the/a web you/they/i want/love
+The thing you will focus on in work or in private can be any of the following options: [the/a] web [you/they/i] [want/love], filling them all out you can decide to strive for: the web you want, the web they want, the web i want, the web you love, the web they love, the web i love, a web you want, a web they want, a web i want, a web you love, a web they love and finally a web i love, which to me is the most apealing option.
 
-the web you want\
-the web they want\
-the web i want
+[#Foucault, 1977]: Foucault, M. (1977). Discipline and punish: The birth of the prison (A. Sheridan, trans.). Penguin Classics.
 
-the web you love\
-the web they love\
-the web i love
+[#Foucault, 1980]: Foucault, M. (1980). Power/knowledge: Selected interviews and other writings, 1972–1977 (C. Gordon, Ed.). Pantheon Books.
 
-a web you want\
-a web they want\
-a web i want
+[#Frankfurt, 1971]: Frankfurt, H. (1971). Freedom of the will and the concept of a person. The Journal of Philosophy, 68(1), 5-20.
 
-a web you love\
-a web they love\
-a web i love
+[#Frankfurt, 1982]: Frankfurt, H. (1982). The importance of what we care about. Synthese, 53(2), 257-272.
 
-## Reference list
+[#Girard, 1961]: Girard, R. (1961). Deceit, desire, and the novel: Self and other in literary structure (Y. Freccero, trans.). Johns Hopkins University Press.
 
-Wittgenstein
+[#Lacan, 1966]: Lacan, J. (1966). Écrits: A selection (A. Sheridan, trans.). Routledge.
 
-Foucault
+[#Levinas, 1961]: Levinas, E. (1961). Totality and infinity: An essay on exteriority (A. Lingis, trans.). Duquesne University Press.
 
-McLuhan
+[#McLuhan, 1964]: McLuhan, M. (1964). Understanding media: The extensions of man. McGraw-Hill.
 
-Levinas
+[#Sartre, 1943]: Sartre, J.-P. (1943). Being and nothingness (H. E. Barnes, trans.). Washington Square Press.
 
-Sartre
+[#Wittgenstein, 1921]: Wittgenstein, L. (1921). Tractatus logico-philosophicus (C. K. Ogden, trans.). Kegan Paul.
 
-Girard
-
-Lacan
-
-Freud
-
-Frankfurt
-
-Haraway
+[#Wittgenstein, 1953]: Wittgenstein, L. (1953). Philosophical investigations (G. E. M. Anscombe, trans.). Blackwell.
 
 <style>
   @media (min-width: 30rem) {
