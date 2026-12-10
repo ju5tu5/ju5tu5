@@ -229,6 +229,21 @@ function calculateLaneSizes(template, containerSize, gap, fontSize, rootFontSize
         const reps = parseInt(count, 10);
         for (let i = 0; i < reps; i++) {
           for (const pt of patternTokens) {
+            const minmax = parseMinMax(pt);
+            if (minmax) {
+              const minVal = parseLengthToPixels(minmax.min, containerSize, fontSize, rootFontSize);
+              const maxVal = minmax.max.endsWith("fr")
+                ? { fr: parseFloat(minmax.max) }
+                : parseLengthToPixels(minmax.max, containerSize, fontSize, rootFontSize);
+
+              lanes.push({ min: minVal || 0, max: maxVal, size: 0 });
+              if (typeof maxVal === "object" && maxVal.fr) {
+                totalFr += maxVal.fr;
+              } else {
+                fixedSpace += minVal || 0;
+              }
+              continue;
+            }
             const size = parseLengthToPixels(pt, containerSize, fontSize, rootFontSize);
             if (pt.endsWith("fr")) {
               const fr = parseFloat(pt);
