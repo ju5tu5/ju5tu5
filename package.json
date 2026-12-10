@@ -17,7 +17,8 @@
   },
   "scripts": {
     "dev": "npx @11ty/eleventy --serve",
-    "build": "npx @11ty/eleventy"
+    "build": "npx @11ty/eleventy",
+    "import:music": "node scripts/import-apple-music.js"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.5",
