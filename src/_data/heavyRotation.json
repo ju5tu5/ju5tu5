@@ -1,0 +1,81 @@
+{
+  "period": "last 30 days",
+  "updated": "2026-12-10",
+  "albums": [
+    {
+      "title": "Tarot",
+      "artist": "Æther Realm",
+      "image": "/assets/fads/aether-realm-tarot.jpg"
+    },
+    {
+      "title": "I Worship Chaos",
+      "artist": "Children of Bodom",
+      "image": "/assets/fads/children-of-bodom-i-worship-chaos.jpg"
+    },
+    {
+      "title": "Diamonds & Gasoline",
+      "artist": "Turnpike Troubadours",
+      "image": "/assets/fads/turnpike-troubadours-diamonds-gasoline.jpg"
+    },
+    {
+      "title": "The Gaslamp Killer at Bastid’s BBQ, Los Angeles, 2025 (DJ Mix)",
+      "artist": "The Gaslamp Killer",
+      "image": "/assets/fads/the-gaslamp-killer-the-gaslamp-killer-at-bastid-s-bbq-los-angeles-2025-dj-mix.jpg"
+    },
+    {
+      "title": "Late Loop",
+      "artist": "Andy Stott",
+      "image": "/assets/fads/andy-stott-late-loop.jpg"
+    },
+    {
+      "title": "Hiss Spun",
+      "artist": "Chelsea Wolfe",
+      "image": "/assets/fads/chelsea-wolfe-hiss-spun.jpg"
+    },
+    {
+      "title": "Solstice",
+      "artist": "A.A. Williams",
+      "image": "/assets/fads/a-a-williams-solstice.jpg"
+    },
+    {
+      "title": "Songs for Satan",
+      "artist": "Dopelord",
+      "image": "/assets/fads/dopelord-songs-for-satan.jpg"
+    },
+    {
+      "title": "Geometry",
+      "artist": "Jega",
+      "image": "/assets/fads/jega-geometry.jpg"
+    },
+    {
+      "title": "TIME II",
+      "artist": "Wintersun",
+      "image": "/assets/fads/wintersun-time-ii.jpg"
+    },
+    {
+      "title": "Neverending",
+      "artist": "Monolord",
+      "image": "/assets/fads/monolord-neverending.jpg"
+    },
+    {
+      "title": "Optical Delusion",
+      "artist": "Orbital",
+      "image": "/assets/fads/orbital-optical-delusion.jpg"
+    },
+    {
+      "title": "May Our Chambers Be Full - EP",
+      "artist": "Emma Ruth Rundle & Thou",
+      "image": "/assets/fads/emma-ruth-rundle-thou-may-our-chambers-be-full-ep.jpg"
+    },
+    {
+      "title": "Ted Lucas",
+      "artist": "Ted Lucas",
+      "image": "/assets/fads/ted-lucas-ted-lucas.jpg"
+    },
+    {
+      "title": "Sinai Dub Box (2012 - 2022)",
+      "artist": "Al Cisneros",
+      "image": "/assets/fads/al-cisneros-sinai-dub-box-2012-2022.jpg"
+    }
+  ]
+}
