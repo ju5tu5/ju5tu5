@@ -32,13 +32,13 @@ Using insights from https://www.joshwcomeau.com/css/custom-css-reset/
 }
 
 html {
-  --light: hsl(0, 0%, 85%);
-  --medium: hsl(0, 0%, 55%);
-  --dark: hsl(0, 0%, 40%);
-
   --color-foreground: CanvasText;
   --color-background: Canvas;
   --color-highlight: red;
+
+  --light: hsl(0, 0%, 85%);
+  --medium: hsl(0, 0%, 55%);
+  --dark: hsl(0, 0%, 40%);
 
   --gap: 1rem;
 
@@ -362,8 +362,9 @@ section.footnotes {
   }
 }
 
-a.citation-ref {
-  color: inherit;
+.citation-ref,
+.citation-ref a {
+  color: hsl(from var(--color-foreground) h s l / 0.55);
   text-decoration: none;
 }
 

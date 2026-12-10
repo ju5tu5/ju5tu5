@@ -21,14 +21,182 @@ I've got a few things going so you can check out how to work with me on the [man
 
 </article>
 
+<!-- Hidden for christmas message
 <canvas aria-label="Generative artwork: a cluster of vines slowly growing upward. Refresh or click for a new composition.">
     Your browser does not support canvas. Please imagine vines creeping up the page.
 </canvas>
+<script src="./assets/script/vines.js" defer></script>
+-->
+
+<!-- Happy Holidays -->
+<svg viewBox="0, 0, 303, 403" id="holidays" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Polka -->
+    <pattern id="polka" width="6" height="6" patternUnits="userSpaceOnUse">
+      <g fill="var(--color-highlight)">
+        <circle cx="0" cy="0" r=".6"/>
+        <circle cx="3" cy="3" r=".6"/>
+        <circle cx="6" cy="0" r=".6"/>
+        <circle cx="0" cy="6" r=".6"/>
+        <circle cx="6" cy="6" r=".6"/>
+      </g>
+    </pattern>
+    <!-- Horizontal dashes -->
+    <pattern id="dash-horizontal" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="1" style="fill: var(--color-highlight)"/>
+    </pattern>
+    <!-- Oblique dashes -->
+    <pattern id="dash-oblique" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(225)">
+      <rect width="1" height="3" style="fill: var(--color-highlight)"/>
+    </pattern>
+    <pattern id="dash-oblique-big" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(225)">
+      <rect width="1" height="24" style="fill: var(--color-highlight)"/>
+    </pattern>
+    <pattern id="dash-oblique-alt" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="1" height="3" style="fill: var(--color-highlight)"/>
+    </pattern>
+    <!-- Vertical dashes -->
+    <pattern id="dash-vertical" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="1" height="3" style="fill: var(--color-highlight)"/>
+    </pattern>
+  </defs>
+
+  <!-- Left Upper  -->
+  <rect x="1.5" y="1.5" width="100" height="50" fill="var(--color-background)" />
+  <rect x="1.5" y="1.5" width="100" height="50" fill="url(#dash-vertical)" />
+
+  <!-- Background Mountains -->
+  <polygon points="1.5,100 75,25 126.5,75 1.5,200" fill="var(--color-background)" />
+  <line x1="50" y1="51.5" x2="103" y2="51.5" />
+  <line x1="50" y1="51.5" x2="100" y2="100" />
+  <line x1="30" y1="70" x2="70" y2="70" />
+
+  <!-- Curvy Polka Rectangle -->
+  <rect x="1.5" y="100" width="150" rx="50" ry="50" height="140" fill="url(#polka)"/>
+
+  <!-- Sidebar -->
+  <rect x="151.5" y="150" width="150" height="150" rx="50" ry="50" fill="url(#dash-vertical)"/>
+  <rect x="200" y="50" width="101.5" height="150" fill="var(--color-background)"/>
+
+  <!-- Oblique Bar top and bottom -->
+  <polygon points="200,123 200,173 301.5,70 301.5,0 200,100" fill="var(--color-background)"/>
+  <polygon points="200,280 301.5,178.5 301.5,200 200,300"  fill="var(--color-background)"/>
+
+  <!-- Sidebar Polka Triangle -->
+  <polygon points="200,200 280,200 200,280"  fill="var(--color-background)"/>
+  <polygon points="200,200 280,200 200,280"  fill="url(#polka)"/>
+
+  <!-- Two Patterned Roundrects -->
+  <rect x="1.5" y="250" width="200" height="100"  rx="50" ry="50" fill="url(#dash-oblique-big)" />
+  <rect x="1.5" y="350" width="200" height="100"  rx="50" ry="50" fill="url(#polka)" /> d
+
+  <!-- Two Dashed Triangles -->
+  <polygon points="200,300 200,350 150,350" fill="var(--color-background)"/>
+  <polygon points="200,300 200,350 150,350" fill="url(#dash-oblique-alt)"/>
+  <polygon points="250,350 250,401.5 200,401.5" fill="url(#dash-horizontal)" stroke-miterlimit="1"/>
+
+  <!-- Lozenge -->
+  <polygon points="150,350 301.5,350 250,350 200,401.5 100,401.5" fill="var(--color-background)"/>
+
+  <!-- Gift -->
+  <line x1="250" y1="401.5" x2="301.5" y2="350"/>
+  <line x1="250" y1="350" x2="301.5" y2="401.5"/>
+  <line x1="276" y1="350" x2="276" y2="401.5"/>
+  <line x1="250" y1="375" x2="301" y2="375"/>
+  <path d="M 280 360 Q 285 350, 275 350 T 265 342, 275 350" fill="transparent"/>
+  <path d="M 270 360 Q 265 350, 275 350 T 285 342, 275 350" fill="transparent"/>
+
+  <!-- Foreground Mountain -->
+  <polygon points="1.5,200 200,1.5 250,50 200,50 200,300 1.5,300" fill="var(--color-background)"/>
+
+  <!-- Tree -->
+  <g class="tree">
+    <line x1="140" y1="149" x2="140" y2="300" />
+    <line x1="140" y1="150" x2="120" y2="170"/>
+    <line x1="140" y1="150" x2="160" y2="170"/>
+    <line x1="140" y1="160" x2="118" y2="180"/>
+    <line x1="140" y1="160" x2="162" y2="180"/>
+    <line x1="140" y1="170" x2="116" y2="190"/>
+    <line x1="140" y1="170" x2="164" y2="190"/>
+    <line x1="140" y1="180" x2="114" y2="200"/>
+    <line x1="140" y1="180" x2="166" y2="200"/>
+    <line x1="140" y1="190" x2="112" y2="210"/>
+    <line x1="140" y1="190" x2="168" y2="210"/>
+    <line x1="140" y1="200" x2="110" y2="220"/>
+    <line x1="140" y1="200" x2="170" y2="220"/>
+    <line x1="140" y1="210" x2="108" y2="230"/>
+    <line x1="140" y1="210" x2="172" y2="230"/>
+    <line x1="140" y1="220" x2="106" y2="240"/>
+    <line x1="140" y1="220" x2="174" y2="240"/>
+    <line x1="140" y1="230" x2="104" y2="250"/>
+    <line x1="140" y1="230" x2="176" y2="250"/>
+    <line x1="140" y1="240" x2="102" y2="260"/>
+    <line x1="140" y1="240" x2="178" y2="260"/>
+    <line x1="140" y1="250" x2="100" y2="270"/>
+    <line x1="140" y1="250" x2="180" y2="270"/>
+    <line x1="140" y1="260" x2="98" y2="280"/>
+    <line x1="140" y1="260" x2="182" y2="280"/>
+    <line x1="140" y1="270" x2="96" y2="290"/>
+    <line x1="140" y1="270" x2="184" y2="290"/>
+  </g>
+
+  <!-- Text -->
+  <text x="20" y="262" id="happyholidays">
+    <tspan>Happy</tspan>
+  </text>
+  <text x="20" y="280" id="happyholidays">
+    <tspan>Holidays</tspan>
+  </text>
+
+  <!-- Bulbs LTR -->
+  <line x1="40" y1="160" x2="40" y2="200"/>
+  <circle cx="40" cy="200" r="5" fill="var(--color-background)"/>
+
+  <line x1="70" y1="130" x2="70" y2="170"/>
+  <circle cx="70" cy="170" r="5" fill="var(--color-background)"/>
+
+  <line x1="140" y1="0" x2="140" y2="30"/>
+  <circle cx="140" cy="30" r="5" fill="var(--color-background)"/>
+
+  <line x1="170" y1="0" x2="170" y2="60"/>
+  <circle cx="170" cy="60" r="5" fill="var(--color-background)"/>
+
+  <line x1="240" y1="100" x2="240" y2="170"/>
+  <circle cx="240" cy="170" r="5" fill="var(--color-background)"/>
+
+  <line x1="260" y1="100" x2="260" y2="140"/>
+  <circle cx="260" cy="140" r="5" fill="var(--color-background)"/>
+
+  <!-- Sun -->
+  <circle cx="250" cy="53" r="50" fill="var(--color-background)" />
+  <circle cx="250" cy="53" r="50" fill="url(#polka)" mask="url(#ring-cut)"/>
+  <circle cx="250" cy="53" r="35" fill="var(--color-background)" />
+  <circle cx="250" cy="53" r="35" fill="url(#dash-oblique)" />
+
+  <!-- Frame -->
+  <rect x="1.5" y="1.5" width="300" height="400" fill="transparent"/>
+</svg>
 
 <style>
-  canvas {
-    width: 100%;
+  #holidays {
+    & > * {
+      stroke: var(--color-highlight);
+      stroke-width: 3;
+    }
+    #polka, 
+    #dash-horizontal,
+    #dash-oblique,
+    #dash-oblique-alt,
+    #dash-vertical,
+    #happyholidays {
+      stroke-width: 0;
+    }
+    #happyholidays {
+      font-weight: bold;
+      fill: var(--color-highlight);
+    }
   }
+
   @media (min-width: 30rem) {
     main {
       place-items: end;
@@ -36,215 +204,9 @@ I've got a few things going so you can check out how to work with me on the [man
     article {
       grid-column: 7 / -1;
     }
-    canvas {
+    #holidays {
       grid-column: 1 / 7;
       grid-row: 1;
-      height: 100%;
     }
   }
 </style>
-
-<script>
-(() => {
-  'use strict'
-
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
-  const canvas = document.querySelector('canvas')
-  const ctx = canvas.getContext('2d')
-  const TAU = Math.PI * 2
-  const UP = -Math.PI / 2
-
-  const rand = (a, b) => a + Math.random() * (b - a)
-  const pick = (...xs) => xs[(Math.random() * xs.length) | 0]
-  const angleDiff = (a, b) => Math.atan2(Math.sin(a - b), Math.cos(a - b)) // shortest signed angular difference
-  const easeOut = t => 1 - (1 - t) ** 3
-
-  let W, H, S       // css-pixel size and a resolution-independent scale
-  let vines, leaves // active growth
-  let rafId = null
-
-  function size() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2)
-    W = canvas.clientWidth
-    H = canvas.clientHeight
-    canvas.width = Math.round(W * dpr)
-    canvas.height = Math.round(H * dpr)
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0) // draw in css pixels
-    ctx.lineCap = 'round'
-    // everything visual scales off the shorter edge → consistent on any resolution
-    S = Math.max(0.55, Math.min(W, H) / 800)
-  }
-
-  function makeVine(x, y, angle, width, hue) {
-    return {
-      x, y, angle, width, hue,
-      age: 0,
-      life: Math.round((H / (1.25 * S)) * rand(0.9, 1.35)),
-      speed: 1.25 * S * rand(0.85, 1.15),
-      swayFreq: rand(0.015, 0.05),
-      swayAmp: rand(0.06, 0.16),
-      phase: rand(0, TAU),
-      leafSide: pick(-1, 1),
-      nextLeaf: Math.round(rand(14, 30)),
-      curl: 0, // nonzero → decorative end-tendril spiraling in on itself
-    }
-  }
-
-  function plantCluster() {
-    vines = []
-    leaves = []
-    const cx = rand(0.22, 0.78) * W         // cluster root, random per refresh
-    const n = 4 + ((Math.random() * 4) | 0)
-    for (let i = 0; i < n; i++) {
-      vines.push(makeVine(
-        cx + rand(-1, 1) * W * 0.09,
-        H + 4,
-        UP + rand(-0.7, 0.7),               // randomized initial heading
-        rand(3.2, 5.8) * S,
-        rand(85, 150)                       // green range, varies per vine
-      ))
-    }
-  }
-
-  function stemWidth(v) {
-    return Math.max(0.35, v.width * (1 - v.age / v.life) ** 0.85)
-  }
-
-  function drawLeaf(l, t) {
-    const len = l.size * t
-    const wid = l.size * 0.42 * t
-
-    ctx.save()
-    ctx.translate(l.x, l.y)
-    ctx.rotate(l.angle)
-    ctx.beginPath()
-    ctx.moveTo(0, 0)
-    ctx.quadraticCurveTo(len * 0.5, -wid, len, 0)
-    ctx.quadraticCurveTo(len * 0.5, wid, 0, 0)
-    ctx.fillStyle = `hsl(${l.hue} ${l.sat}% ${l.light}%)`
-    ctx.fill()
-    ctx.beginPath()                                  // midrib
-    ctx.moveTo(0, 0)
-    ctx.lineTo(len * 0.92, 0)
-    ctx.lineWidth = Math.max(0.4, 0.06 * len)
-    ctx.strokeStyle = `hsl(${l.hue} ${l.sat}% ${l.light - 12}%)`
-    ctx.stroke()
-    ctx.restore()
-  }
-
-  function stepVine(v) {
-    const px = v.x, py = v.y
-
-    if (v.curl) {
-      v.curl *= 1.03                                // tighten into a spiral
-      v.angle += v.curl
-    } else {
-      v.angle += angleDiff(UP, v.angle) * 0.03      // gentle upward bias (0.016)
-      v.angle += Math.sin(v.age * v.swayFreq + v.phase) * v.swayAmp // undulation
-      v.angle += rand(-0.11, 0.11)                  // jitter → unique every run
-    }
-
-    v.x += Math.cos(v.angle) * v.speed
-    v.y += Math.sin(v.angle) * v.speed
-    v.age++
-
-    const w = stemWidth(v)
-    ctx.beginPath()
-    ctx.moveTo(px, py)
-    ctx.lineTo(v.x, v.y)
-    ctx.lineWidth = w
-    ctx.strokeStyle = `hsl(${v.hue} 42% ${26 + (1 - w / v.width) * 14}%)`
-    ctx.stroke()
-
-    // foliage
-    if (!v.curl && v.age >= v.nextLeaf && w > 0.8) {
-      v.nextLeaf = v.age + Math.round(rand(14, 30) / S)
-      v.leafSide *= -1
-      leaves.push({
-        x: v.x, y: v.y,
-        angle: v.angle + v.leafSide * rand(0.5, 1.15),
-        size: rand(9, 22) * S * Math.min(1, w / (2 * S) + 0.45),
-        hue: v.hue + rand(-14, 14),
-        sat: rand(38, 58),
-        light: rand(30, 44),
-        t: 0,
-        grow: Math.round(rand(24, 48)), // frames to unfold
-      })
-    }
-
-    // branching
-    if (!v.curl && w > 1.5 * S && vines.length < 70 && Math.random() < 0.014) {
-      vines.push(makeVine(
-        v.x, v.y,
-        v.angle + pick(-1, 1) * rand(0.45, 1.0),
-        w * rand(0.55, 0.7),
-        v.hue + rand(-10, 10)
-      ))
-    }
-
-    // death: exhausted, too thin, or wandered off-canvas
-    if (v.age >= v.life || w <= 0.4 || v.x < -30 || v.x > W + 30 || v.y < -30 || v.y > H + 30) {
-      if (!v.curl && Math.random() < 0.45 && v.y > 0) {
-        // end in a small tendril curl instead of just stopping
-        v.curl = v.leafSide * rand(0.14, 0.24)
-        v.age = 0
-        v.life = Math.round(rand(26, 44))
-        v.width = Math.max(1, w)
-        v.speed *= 0.75
-        return true
-      }
-      return false
-    }
-    return true
-  }
-
-  function stepLeaves() {
-    for (let i = leaves.length - 1; i >= 0; i--) {
-      const l = leaves[i]
-      l.t++
-      drawLeaf(l, easeOut(Math.min(1, l.t / l.grow))) // opaque redraw covers prior frame
-      if (l.t >= l.grow) leaves.splice(i, 1)
-    }
-  }
-
-  function frame() {
-    for (let i = vines.length - 1; i >= 0; i--) {
-      if (!stepVine(vines[i])) vines.splice(i, 1)
-    }
-    stepLeaves()
-    rafId = (vines.length || leaves.length) ? requestAnimationFrame(frame) : null
-  }
-
-  function start() {
-    if (rafId) cancelAnimationFrame(rafId)
-    size()
-    ctx.clearRect(0, 0, W, H) // stays transparent
-    plantCluster()
-    if (reducedMotion.matches) {
-      // draw the finished composition in one go
-      let safety = 20000 // max 20000 steps, no infinite loops here
-      while ((vines.length || leaves.length) && safety--) {
-        for (let i = vines.length - 1; i >= 0; i--) {
-          if (!stepVine(vines[i])) vines.splice(i, 1)
-        }
-        stepLeaves()
-      }
-      rafId = null
-    } else {
-      rafId = requestAnimationFrame(frame)
-    }
-  }
-
-  // regrow on click/tap and on resize (debounced)
-  canvas.addEventListener('click', start)
-  let resizeTimer
-  addEventListener('resize', () => {
-    clearTimeout(resizeTimer)
-    resizeTimer = setTimeout(() => {
-      if (canvas.clientWidth !== W || canvas.clientHeight !== H) start()
-    }, 250)
-  })
-
-  start()
-})()
-</script>

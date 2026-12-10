@@ -456,9 +456,9 @@ function render_citation_ref(tokens, idx, options, env, slf) {
   if (tokens[idx].meta.subId > 0) refid += `:${tokens[idx].meta.subId}`
 
   return (
-    `(<a href="#cite${id}" id="citeref${refid}" class="citation-ref">${caption}</a>` +
+    `<span class="citation-ref">(<a href="#cite${id}" id="citeref${refid}">${caption}</a>` +
     (locator ? `, ${escapeHtml(locator)}` : '') +
-    ')'
+    ')</span>'
   )
 }
 
