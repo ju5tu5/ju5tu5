@@ -64,6 +64,8 @@ body {
 
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+  /* Let long words and URLs wrap instead of widening the page */
+  overflow-wrap: break-word;
 }
 
 h1,
@@ -317,7 +319,8 @@ main {
   min-height: 100vh;
 
   display: grid;
-  grid-template-columns: repeat(var(--colls), 1fr);
+  /* minmax(0, …) keeps wide content from stretching columns past the viewport */
+  grid-template-columns: repeat(var(--colls), minmax(0, 1fr));
   gap: var(--gap);
 
   * + * {
