@@ -16,6 +16,16 @@ if (editor != null) {
     localStorage.setItem(localStorageItemName, editor.value)
     personalStyleElement.textContent = editor.value
   })
+
+  document
+    .querySelector('section.console button.reset')
+    ?.addEventListener('click', () => {
+      if (editor.value && !confirm('Remove all your custom CSS?')) return
+      localStorage.removeItem(localStorageItemName)
+      personalStyleElement.textContent = ''
+      editor.value = ''
+      editor.focus()
+    })
 }
 
 function getOrCreateLocalStorageItem(itemName) {
