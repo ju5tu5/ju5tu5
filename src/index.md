@@ -87,8 +87,8 @@ I've got a few things going so you can check out how to work with me on the [man
   <polygon points="200,200 280,200 200,280"  fill="url(#polka)"/>
 
   <!-- Two Patterned Roundrects -->
-  <rect x="1.5" y="250" width="200" height="100"  rx="50" ry="50" fill="url(#dash-oblique-big)" />
-  <rect x="1.5" y="350" width="200" height="100"  rx="50" ry="50" fill="url(#polka)" /> d
+  <rect x="1.5" y="250" width="198.5" height="100"  rx="50" ry="50" fill="url(#dash-oblique-big)" />
+  <rect x="1.5" y="350" width="200" height="100"  rx="50" ry="50" fill="url(#polka)" />
 
   <!-- Two Dashed Triangles -->
   <polygon points="200,300 200,350 150,350" fill="var(--color-background)"/>
