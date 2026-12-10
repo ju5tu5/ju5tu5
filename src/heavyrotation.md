@@ -1,5 +1,5 @@
 ---
-title: Fads
+title: Heavy rotation
 date: 2026-11-10
 tags: article
 ---
@@ -7,19 +7,19 @@ tags: article
 # Music in heavy rotation
 
 {% if heavyRotation.albums.size > 0 -%}
-<p>My most played albums on Apple Music over the {{ heavyRotation.period }}.</p>
-<section class="fads">
+  <p>My most played albums on Apple Music over the {{ heavyRotation.period }}.</p>
+  <section class="fads">
 {%- for album in heavyRotation.albums %}
-<article>
-<h2><cite>{{ album.title | escape }}</cite> <span>by {{ album.artist | escape }}</span></h2>
+    <article>
+      <h2><cite>{{ album.title | escape }}</cite> <span>by {{ album.artist | escape }}</span></h2>
 {%- if album.image != "" %}
-<img src="{{ album.image | escape }}" alt="Album artwork of {{ album.title | escape }} by {{ album.artist | escape }}" width="300" height="300" loading="lazy">
+      <img src="{{ album.image | escape }}" alt="Album artwork of {{ album.title | escape }} by {{ album.artist | escape }}" width="300" height="300" loading="lazy">
 {%- endif %}
-</article>
+    </article>
 {%- endfor %}
-</section>
+  </section>
 {%- else -%}
-<p>Nothing to show right now, have a look at <a href="https://www.last.fm/user/ju5tu5nl">my Last.fm profile</a> instead.</p>
+  <p>Nothing to show right now, have a look at <a href="https://www.last.fm/user/ju5tu5nl">my Last.fm profile</a> instead.</p>
 {%- endif %}
 
 <style>
