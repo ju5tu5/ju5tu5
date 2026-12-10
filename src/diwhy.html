@@ -15,6 +15,7 @@ date: 2022-10-10
 
   <section class="console">
     <h2>edit personal-style.css</h2>
+    <button type="button" class="reset">reset</button>
     <textarea
       name="diwhy"
       id="diwhy"
@@ -56,6 +57,27 @@ date: 2022-10-10
       1.2em 0 orange,
       2.4em 0 green;
     z-index: 10;
+  }
+
+  section.console button.reset {
+    position: absolute;
+    top: 0.2rem;
+    right: 0.4rem;
+    margin: 0;
+    padding: 0 0.5rem;
+    border: 1px solid gray;
+    border-radius: 0.3rem;
+    background: linear-gradient(to bottom, white, silver);
+    color: black;
+    font-size: 0.8rem;
+    line-height: 1rem;
+    cursor: pointer;
+    z-index: 10;
+
+    &:hover,
+    &:focus-visible {
+      border-color: var(--color-highlight);
+    }
   }
 
   section.console textarea {
