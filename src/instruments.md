@@ -5,7 +5,7 @@ date: 2026-07-14
 
 <article>
 
-## Instrument Panels
+# Instrument Panels
 
 Last week i random shuffled all music in my library and while listening to Less Than, a song from the album <cite>Add violence by Nine Inch Nails</cite> (see image) i got inspired by the distressed instrument panel on the cover.
 
