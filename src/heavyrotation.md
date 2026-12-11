@@ -8,15 +8,15 @@ tags: article
 
 {% if heavyRotation.albums.size > 0 -%}
   <p>My most played albums on Apple Music over the {{ heavyRotation.period }}.</p>
-  <section class="fads">
-{%- for album in heavyRotation.albums %}
-    <article>
-      <h2><cite>{{ album.title | escape }}</cite> <span>by {{ album.artist | escape }}</span></h2>
-{%- if album.image != "" %}
-      <img src="{{ album.image | escape }}" alt="Album artwork of {{ album.title | escape }} by {{ album.artist | escape }}" width="300" height="300" loading="lazy">
-{%- endif %}
-    </article>
-{%- endfor %}
+  <section class="heavyrotation">
+  {%- for album in heavyRotation.albums %}
+      <article>
+        <h3><cite>{{ album.title | escape }}</cite> <span>by {{ album.artist | escape }}</span></h3>
+        {%- if album.image != "" %}
+          <img src="{{ album.image | escape }}" alt="Album artwork of {{ album.title | escape }} by {{ album.artist | escape }}" width="300" height="300" loading="lazy">
+        {%- endif %}
+      </article>
+  {%- endfor %}
   </section>
 {%- else -%}
   <p>Nothing to show right now, have a look at <a href="https://www.last.fm/user/ju5tu5nl">my Last.fm profile</a> instead.</p>
@@ -28,7 +28,7 @@ tags: article
     justify-self: stretch;
   }
 
-  .fads {
+  section.heavyrotation {
     --fads-colls: 1;
     display: grid;
     grid-template-columns: repeat(var(--fads-colls), 1fr);
@@ -45,16 +45,10 @@ tags: article
     article {
       display: grid;
       grid-template-areas: 'stack';
-      aspect-ratio: 1;
-      overflow: hidden;
       margin: 0;
+      aspect-ratio: 1;
       background: var(--light);
-      outline: 0 solid var(--color-highlight);
-      transition: outline-width 0.2s;
-
-      &:hover {
-        outline-width: 0.25rem;
-      }
+      overflow: hidden;
 
       > * {
         grid-area: stack;
@@ -62,23 +56,23 @@ tags: article
       }
     }
 
-    h2 {
+    h3 {
       position: relative;
       z-index: 1;
       align-self: start;
       padding: calc(var(--gap) / 2) calc(var(--gap) / 2) calc(var(--gap) * 2);
       background: linear-gradient(
-        hsl(from Canvas h s l / 0.8),
-        hsl(from Canvas h s l / 0.4) 60%,
+        hsl(from var(--color-background) h s l / 0.8),
+        hsl(from var(--color-background) h s l / 0.4) 60%,
         transparent
       );
       font-size: 1rem;
       line-height: 1.25;
       text-shadow:
-        -1px 1px 1px Canvas,
-        0 0 0.2em Canvas,
-        0 0 0.4em Canvas,
-        0 0 0.6em Canvas;
+        -1px 1px 1px var(--color-background),
+        0 0 0.2em var(--color-background),
+        0 0 0.4em var(--color-background),
+        0 0 0.6em var(--color-background);
 
       cite {
         display: block;
