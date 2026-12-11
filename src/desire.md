@@ -4,7 +4,7 @@ date: 2023-07-10
 tags: article
 ---
 
-## On wanting to write
+# On wanting to write
 
 You probably have experience with desire... god knows i've had my share. Sometimes i crave
 something sweet, sometimes savory, sometimes i want chaos, and other times a little rest. Lately

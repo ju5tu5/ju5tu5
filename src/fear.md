@@ -4,7 +4,7 @@ date: 2026-10-22
 tags: article
 ---
 
-## On AI fear
+# On AI fear
 
 > Once men turned their thinking over to machines in the hope that this would set them free. But that only permitted other men with machines to enslave them.
 >
@@ -16,7 +16,7 @@ Working in ICT-education it is hard to fathom how people talk about AI. Some col
 
 We set out to see how AI discourse echoes dystopian science fiction and scientific theories using Butler to show this is performative reiteration. Then we look at how tech-feudalists produce fear of the very technology they propel. Embracing Foucault we argue that this is not a reaction to AIs impact but a discursive explosion that produces AI as a dangerous subject. After examining how anthropomorphic language constitutes AI as an agent while hiding human agency we conclude by showing that altering the way we speak about AI might hold the key to countering fear.
 
-### Nothing new under the sun
+## Nothing new under the sun
 
 Discourse on artificial intelligence can be traced back to the age of mythology, we will look at a few examples of AI in modern science-fiction literature to paint a backdrop for addressing contemporary AI fearmongering, a speech act that we might call performative in the Butlerian sense. This is “not a singular "act," for it is always a reiteration of a norm or set of norms, and to the extent that it acquires an actlike status in the present, it conceals or dissimulates the conventions of which it is a repetition.” [p12][#Butler, 1993] Contemporary AI discourse resembles dystopian narrative from the sci-fi genre, we will expand this view later, let’s look at three particularly exemplary examples.
 
@@ -28,7 +28,7 @@ Of course, sci-fi is not the only genre speculating about AI futures. Mathematic
 
 Since its arrival during the last decade, AI has had an undeniable disruptive impact across many fields. Real impact like the emergence of new jobs and the reinvention or succumbing of a lot of old ones, the emergence of new pathologies and self help chatbots, automated solving of mathematical problems and lately, automated hack-attacks on supermarket chains, banks and software houses that have been all over the news. Although all these symptoms are definitely disruptive and definitely change lives, they are far from being the end of the world. The impact is real but discourse about AI is shifting, nudging the AI futures frame from being merely disruptive and something we can react to, towards an existential fear resembling dystopian science fiction.
 
-### Fearmongering about AI
+## Fearmongering about AI
 
 The disruptive impact of AI is a fruitful subject spoken about by heaps of people. The most featured voices are those Yanis Varoufakis calls tech-feudalists: ultra-wealthy tech founders who own the digital platforms, cloud infrastructure, and foundational models extracting rent from our modern economy [#Varoufakis, 2023]. Paradoxically, fearmongering about AI-driven extinction comes directly from these tech executives While poaching the brightest AI scientists from competitors, pouring billions into data centers and racing to build what by decree of Trump and in line with Bostrom must now be called superintelligence (SI). Instead of showing a tiny bit of accountability for the disruptive impact of their products, these tech-feudalists channel a dystopian discourse about AI producing the fear they warn against. Again, following Butler, “this act is not primarily theatrical; indeed, its apparent theatricality is produced to the extent that its historicity remains dissimulated (and, conversely, its theatricality gains a certain inevitability given the impossibility of a full disclosure of its historicity). Within speech act theory, a performative is that discursive practice that enacts or produces that which it names. [p12-13][#Butler, 1993]
 
@@ -50,7 +50,7 @@ Although discourse is concerned with the impact of AI there is extreme vagueness
 
 Of course there is a counter-narrative as well. Distinguishing engineering, the making of useful tools from science, attempting to understand what the world is like, Chomsky stated at the 2022 Web Summit that LLMs “are good engineering, but they’re not good science.” [#Chomsky, 2022] Technically speaking, AI or LLMs generate output by repeatedly computing a probability distribution over possible next tokens and a separate decoding procedure samples from it. This decoding procedure is determined by humans, they program the way of sampling, the temperature, the stop rules and system prompts, all these shape the answers users receive. Although incredibly useful and applicable in a lot of domains, there is no proof that the LLM way of computing resembles human thinking. [#McLean, 2026] Alas, for the purpose of this essay we can’t lose ourselves in a religious debate about whether or not LLMs resemble human thinking or if AGI is achievable at all. What follows next does not depend on the settling of this debate. We will look at what attribution of verbs pointing at human faculties like _reasoning_ do in the framing of AI systems.
 
-### The words we use to talk about AI
+## The words we use to talk about AI
 
 Butler describes the constitution of gender as follows: “…construction is neither a single act nor a causal process initiated by a subject and culminating in a set of fixed effects. Construction not only takes place in time, but is itself a temporal process which operates through the reiteration of norms.” [p10][#Butler, 1993] Looking back at our examples from science and sci-fi we can see that the words used to describe AI were never neutral. There has always been a habit of using words that ascribe human faculties to other objects in many places, the same in computer science. A few examples: _computer_ used to be the name of a job and these machines have _memory_ on which bits and bytes are stored. It is mere habit that during the rise of artificial intelligence as a scientific subject within computer science, similar descriptions were used. _Neural nets_ are computer programs that loosely resemble the way our brain cells are organized and terms like _machine learning_ and _training_ are used to describe loading data into a neural net. Every computer scientist is trained using this vocabulary so it feels very natural to use it.
 
@@ -58,7 +58,7 @@ Some of the popular AI interfaces are actively designed to show their processing
 
 Of course AI as an agent is not only linguistic, the hardware, the energy consumption and the people working at AI companies are not just discursive fictions. Following Butler’s argument, “To claim that discourse is formative is not to claim that it originates, causes, or exhaustively composes that which it concedes; rather, it is to claim that there is no reference to a pure body which is not at the same time a further formation of that body.” [p10-11][#Butler, 1993] Carrying this argument over to our subject, there is no reference to a neutral description of what AI really is, that is not at the same time a further formation of that AI. Bending Butler’s use of Nietzsche to our purpose and filling in AI where they use gender, “There is no [AI] identity behind the expressions of [AI]; that identity is performatively constituted by the very “expressions” that are said to be its results.” [p34][#Butler, 1990] These similarities only hold up to a certain point. Within discourse it seems like AI operates out of its own volition, but of course AI can’t move without being moved. It is always instantiated, set into action by a human being, so the attribution of agency hides actual agency. Remember Herbert’s warning about AI? Behind every supposed AI act, there is at least one human being deciding to set things in motion. Because discourse about AI is where its productive power originates, it also forms a possible attack vector. An obvious approach to counter AI fear and the danger it might bring would be to change the way we speak about AI.
 
-### Towards a new vocabulary
+## Towards a new vocabulary
 
 How do we approach changing AI discourse? After all, as we have seen with Butler there is no outside from which we can speak about AI that is not itself formed by discourse. Foucault’s approach unraveling discourse is to “…conduct an ascending analysis of power, starting, that is, from its infinitesimal mechanisms, which each have their own history, their own trajectory, their own techniques and tactics, and then see how these mechanisms of power have been — and continue to be — invested, colonised, utilised, involuted, transformed, displaced, extended etc., by ever more general mechanisms and by forms of global domination.” [p99][#Foucault, 1980] We might try to reverse this strategy and try to invest, colonise and utilise current AI discourse with a different approach hoping to set something in motion.
 

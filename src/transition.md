@@ -4,7 +4,7 @@ date: 2025-05-15
 tags: article
 ---
 
-## On transitions
+# On transitions
 
 Transitions are the silent passages of existence, where the known trembles at the edge of the
 unknown, and time itself seems to hesitate. They are the liminal spaces where identity dissolves

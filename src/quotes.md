@@ -3,9 +3,9 @@ title: Quotes
 ---
 
 {%- for quote in collections.quote -%}
-<article data-category="{{ quote.data.category }}">
-{{ quote.content }}
-</article>
+  <article data-category="{{ quote.data.category }}">
+  {{ quote.content }}
+  </article>
 {%- endfor -%}
 
 <!-- Comment needed to prevent missing </p> parse error.. 11ty glitch? -->

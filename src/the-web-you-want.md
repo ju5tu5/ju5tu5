@@ -4,11 +4,11 @@ date: 2026-04-17
 tags: article
 ---
 
-## Four Words: The Web You Want
+# Four Words: The Web You Want
 
 The instigator for this talk is Vasilis van Gemert who had the brilliant idea to organise a conference called 'The Web You Want' at the Amsterdam University of Applied Sciences. Me being me - computer scientist/ philosopher/ lecturer - i immediately started tripping on the title: Why these exact choice of words? What does it all mean? This is due to an acquired philosophical tendency to complexify everything i encounter beyond comprehension, looking for clarity i might never reach. However, the journey is more important than the destination… right? I'd like you to tag along on this trip along four words in which i will ask the following questions and, within given time, search for possible answers.
 
-### Four questions
+## Four questions
 
 - Is this conference really about 'the' web, or could it be about 'a' web?
 - What is the content and extent of the word 'web' and what meaning is attached to it in this context?
