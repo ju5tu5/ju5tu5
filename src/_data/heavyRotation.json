@@ -1,16 +1,11 @@
 {
   "period": "last 30 days",
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "albums": [
     {
       "title": "Tarot",
       "artist": "Æther Realm",
       "image": "/assets/fads/aether-realm-tarot.jpg"
-    },
-    {
-      "title": "I Worship Chaos",
-      "artist": "Children of Bodom",
-      "image": "/assets/fads/children-of-bodom-i-worship-chaos.jpg"
     },
     {
       "title": "Diamonds & Gasoline",
@@ -23,11 +18,6 @@
       "image": "/assets/fads/the-gaslamp-killer-the-gaslamp-killer-at-bastid-s-bbq-los-angeles-2025-dj-mix.jpg"
     },
     {
-      "title": "Late Loop",
-      "artist": "Andy Stott",
-      "image": "/assets/fads/andy-stott-late-loop.jpg"
-    },
-    {
       "title": "Hiss Spun",
       "artist": "Chelsea Wolfe",
       "image": "/assets/fads/chelsea-wolfe-hiss-spun.jpg"
@@ -38,19 +28,9 @@
       "image": "/assets/fads/a-a-williams-solstice.jpg"
     },
     {
-      "title": "Songs for Satan",
-      "artist": "Dopelord",
-      "image": "/assets/fads/dopelord-songs-for-satan.jpg"
-    },
-    {
       "title": "Geometry",
       "artist": "Jega",
       "image": "/assets/fads/jega-geometry.jpg"
-    },
-    {
-      "title": "TIME II",
-      "artist": "Wintersun",
-      "image": "/assets/fads/wintersun-time-ii.jpg"
     },
     {
       "title": "Neverending",
@@ -76,6 +56,31 @@
       "title": "Sinai Dub Box (2012 - 2022)",
       "artist": "Al Cisneros",
       "image": "/assets/fads/al-cisneros-sinai-dub-box-2012-2022.jpg"
+    },
+    {
+      "title": "Wild Light",
+      "artist": "65daysofstatic",
+      "image": "/assets/fads/65daysofstatic-wild-light.jpg"
+    },
+    {
+      "title": "Season of Bloodshed",
+      "artist": "Æther Realm",
+      "image": "/assets/fads/aether-realm-season-of-bloodshed.jpg"
+    },
+    {
+      "title": "Björk Orkestral with the Hamrahlíð Choir (Live at Harpa Hall, Reykjavík)",
+      "artist": "Björk & The Hamrahlíð Choir",
+      "image": "/assets/fads/bjork-the-hamrahlid-choir-bjork-orkestral-with-the-hamrahlid-choir-live-at-harpa-hall-reykjavik.jpg"
+    },
+    {
+      "title": "From the Dark",
+      "artist": "Tony Iommi & Jorn",
+      "image": "/assets/fads/tony-iommi-jorn-from-the-dark.jpg"
+    },
+    {
+      "title": "Long Distance Trip",
+      "artist": "Samsara Blues Experiment",
+      "image": "/assets/fads/samsara-blues-experiment-long-distance-trip.jpg"
     }
   ]
 }
