@@ -8,16 +8,14 @@ tags: article
 
 {% if heavyRotation.albums.size > 0 -%}
   <p>My most played albums on Apple Music over the {{ heavyRotation.period }}.</p>
-  <section class="heavyrotation">
   {%- for album in heavyRotation.albums %}
-      <article>
-        <h3><cite>{{ album.title | escape }}</cite> <span>by {{ album.artist | escape }}</span></h3>
-        {%- if album.image != "" %}
-          <img src="{{ album.image | escape }}" alt="Album artwork of {{ album.title | escape }} by {{ album.artist | escape }}" width="300" height="300" loading="lazy">
-        {%- endif %}
-      </article>
+    <section>
+      <h3><cite>{{ album.title | escape }}</cite> <span>by {{ album.artist | escape }}</span></h3>
+      {%- if album.image != "" %}
+        <img src="{{ album.image | escape }}" alt="Album artwork of {{ album.title | escape }} by {{ album.artist | escape }}" width="300" height="300" loading="lazy">
+      {%- endif %}
+    </section>
   {%- endfor %}
-  </section>
 {%- else -%}
   <p>Nothing to show right now, have a look at <a href="https://www.last.fm/user/ju5tu5nl">my Last.fm profile</a> instead.</p>
 {%- endif %}
@@ -25,40 +23,44 @@ tags: article
 <style>
   main > article {
     grid-column: 1 / -1;
-    justify-self: stretch;
-  }
-
-  section.heavyrotation {
-    --fads-colls: 1;
     display: grid;
-    grid-template-columns: repeat(var(--fads-colls), 1fr);
-    gap: var(--gap);
-
-    /* 15 albums fill 1, 3 or 5 columns without leftovers */
+    grid-template-columns: subgrid;
+    
+    &> h2 {
+      grid-column: 1 / -1;
+    }
+    
+    &> p {
+      grid-column: 1 / -1;
+    }
+  }
+  
+  section {
+    grid-column: span 12;
     @media (min-width: 30rem) {
-      --fads-colls: 3;
+      grid-column: span 6;
+    }
+    @media (min-width: 45rem) {
+      grid-column: span 4;
     }
     @media (min-width: 60rem) {
-      --fads-colls: 5;
+      grid-column: span 3;
+    }
+    @media (min-width: 75rem) {
+      grid-column: span 2;
     }
 
-    article {
-      display: grid;
-      grid-template-areas: 'stack';
-      margin: 0;
-      aspect-ratio: 1;
-      background: var(--light);
-      overflow: hidden;
+    display: grid;
+    grid-template-areas: "stack";
+    overflow: hidden;
 
-      > * {
-        grid-area: stack;
-        margin: 0;
-      }
+    & * {
+      margin: 0;
+      grid-area: stack;
     }
 
     h3 {
       position: relative;
-      z-index: 1;
       align-self: start;
       padding: calc(var(--gap) / 2) calc(var(--gap) / 2) calc(var(--gap) * 2);
       background: linear-gradient(
@@ -81,17 +83,17 @@ tags: article
 
       span {
         display: block;
-        margin: 0;
-        font-size: 0.8em;
+        font-size: .8em;
         font-weight: normal;
         font-style: italic;
       }
     }
-
     img {
-      width: 100%;
+      width: 100%; 
       height: 100%;
+      aspect-ratio: 1;
       object-fit: cover;
     }
   }
+
 </style>
